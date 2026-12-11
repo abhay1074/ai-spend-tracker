@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-spend-tracker
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/dashboard
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0

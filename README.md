@@ -2,6 +2,8 @@
 
 Upload a card statement or expense bill and see every AI tool a company pays for: spend vs limit, extra cost over limits, what could be saved, and a budget per team.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/abhay1074/ai-spend-tracker)
+
 ## Stack
 
 | Part | Tech |
@@ -62,5 +64,9 @@ The first row must be column names. Needs a **Date**, **Description** (or Narrat
 ## Add an AI vendor
 
 Add a line to `server/vendors.js`: `["Jasper", "Productivity AI", "Seat", /JASPER/]`. The first match wins.
+
+## Deploy on Render
+
+`render.yaml` sets it up: build `npm ci --include=dev && npm run build`, start `npm start`, Node 22. Click the button above, or in Render choose New → Blueprint and pick this repo. On the free plan the app sleeps when idle (first visit takes ~30–50 s) and uploaded data resets when it restarts.
 
 Prototype for a Volopay growth assignment; not an official Volopay product. The sample company is made up.
