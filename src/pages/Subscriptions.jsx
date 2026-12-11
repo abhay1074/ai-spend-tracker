@@ -22,7 +22,7 @@ export default function Subscriptions() {
       </div>
 
       <section className="card flush">
-        <table className="table">
+        <table className="table cards">
           <thead>
             <tr>
               <th>Tool</th>
@@ -38,7 +38,7 @@ export default function Subscriptions() {
           <tbody>
             {subs.map((s) => (
               <tr key={s.tool}>
-                <td>
+                <td className="cell-main">
                   <div className="tool-cell">
                     <ToolAvatar name={s.tool} />
                     <div>
@@ -47,19 +47,19 @@ export default function Subscriptions() {
                     </div>
                   </div>
                 </td>
-                <td className="nowrap"><span className="muted">{s.billing === "Usage" ? "Pay per use" : "Fixed plan"}</span></td>
-                <td className="r"><EditableAmount value={s.limit} isDefault={s.isDefaultLimit} label={`Limit for ${s.tool}`} onSave={(v) => saveLimit(s.tool, v)} /></td>
-                <td className="r">
+                <td className="nowrap" data-label="Billing"><span className="muted">{s.billing === "Usage" ? "Pay per use" : "Fixed plan"}</span></td>
+                <td className="r" data-label="Limit"><EditableAmount value={s.limit} isDefault={s.isDefaultLimit} label={`Limit for ${s.tool}`} onSave={(v) => saveLimit(s.tool, v)} /></td>
+                <td className="r" data-label="Spent">
                   {inr(s.spent)}
                   {s.change != null && Math.abs(s.change) >= 0.05 && <span className={`chg ${s.change > 0 ? "up" : "down"}`}>{change(s.change)}</span>}
                 </td>
-                <td className="used-col"><div className="used"><Progress used={s.used} /><span className="small">{pct(s.used)}</span></div></td>
-                <td className="r">{s.extra > 0 ? <span className="bad-text">{inr(s.extra)}</span> : <span className="muted">–</span>}</td>
-                <td className="r" title={s.saveReason || ""}>
+                <td className="used-col" data-label="Used"><div className="used"><Progress used={s.used} /><span className="small">{pct(s.used)}</span></div></td>
+                <td className="r" data-label="Extra cost">{s.extra > 0 ? <span className="bad-text">{inr(s.extra)}</span> : <span className="muted">–</span>}</td>
+                <td className="r" data-label="Could save" title={s.saveReason || ""}>
                   {s.couldSave > 0 ? <span className="good-text">{inr(s.couldSave)}</span> : <span className="muted">–</span>}
                   {s.saveReason && <span className="muted small block">{s.saveReason}</span>}
                 </td>
-                <td><Status status={s.status} /></td>
+                <td className="cell-status"><Status status={s.status} /></td>
               </tr>
             ))}
           </tbody>

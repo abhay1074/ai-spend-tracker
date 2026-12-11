@@ -42,20 +42,20 @@ export default function Transactions() {
       </div>
 
       <section className="card flush">
-        <table className="table">
+        <table className="table cards">
           <thead>
             <tr><th>Date</th><th>Description</th><th>Person</th><th>Paid with</th><th className="r">Amount</th><th>Matched as</th><th></th></tr>
           </thead>
           <tbody>
             {shown.map((r) => (
               <tr key={r.id}>
-                <td className="muted nowrap">{dayMonth(r.date)}</td>
-                <td>{r.description}</td>
-                <td><span>{r.person}</span><span className="muted small block">{r.team}</span></td>
-                <td>{r.personal ? <span className="pill warn">Personal card</span> : <span className="muted">{r.payment}</span>}</td>
-                <td className="r">{inr(r.amount)}</td>
-                <td>{r.tool ? <span className="pill ai">{r.tool}</span> : <span className="muted">Not AI</span>}</td>
-                <td className="r">
+                <td className="muted nowrap cell-date">{dayMonth(r.date)}</td>
+                <td className="cell-main"><strong className="desc">{r.description}</strong></td>
+                <td data-label="Person"><span>{r.person}</span><span className="muted small block">{r.team}</span></td>
+                <td data-label="Paid with">{r.personal ? <span className="pill warn">Personal card</span> : <span className="muted">{r.payment}</span>}</td>
+                <td className="r" data-label="Amount">{inr(r.amount)}</td>
+                <td data-label="Matched as">{r.tool ? <span className="pill ai">{r.tool}</span> : <span className="muted">Not AI</span>}</td>
+                <td className="r cell-action">
                   <button className="btn sm" onClick={() => fix(r)}>
                     {r.override ? "Undo" : r.tool ? "Not AI" : "Mark as AI"}
                   </button>

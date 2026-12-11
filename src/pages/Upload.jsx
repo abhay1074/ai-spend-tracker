@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { FileUp, ShieldCheck, Sparkles, Wallet, ArrowRight } from "lucide-react";
+import { FileUp, ShieldCheck, Sparkles, Wallet, ArrowRight, PlayCircle } from "lucide-react";
 import { api } from "../api.js";
 import { useData } from "../App.jsx";
 import Logo from "../components/Logo.jsx";
@@ -63,8 +63,15 @@ export default function Upload() {
 
           {error && <p className="error">{error}</p>}
 
-          <button className="btn link" disabled={busy} onClick={() => run(api.sample)}>
-            No file handy? Try a sample company
+          <div className="or"><span>or</span></div>
+
+          <button className="sample-btn" disabled={busy} onClick={() => run(api.sample)}>
+            <span className="sample-icon"><PlayCircle size={22} /></span>
+            <span className="sample-text">
+              <strong>Try with sample data</strong>
+              <span>A made-up 120-person startup, 3 months of spend</span>
+            </span>
+            <ArrowRight size={18} className="sample-arrow" />
           </button>
         </div>
         <Illustration />
