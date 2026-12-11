@@ -2,6 +2,8 @@
 
 Upload a card statement or expense bill and see every AI tool a company pays for: spend vs limit, extra cost over limits, what could be saved, and a budget per team.
 
+**Live:** https://ai-spend-tracker-6l3c.onrender.com (free plan: first visit after a quiet spell takes ~50 s)
+
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/abhay1074/ai-spend-tracker)
 
 ## Stack
