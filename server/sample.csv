@@ -1,0 +1,78 @@
+Date,Description,Amount (INR),Cardholder,Team,Payment
+2026-09-01,AMAZON WEB SERVICES,182000,Rahul Mehta,Engineering,Company card
+2026-09-02,OPENAI *CHATGPT TEAM,8500,Sara Khan,Marketing,Company card
+2026-09-03,ANYSPHERE INC CURSOR USAGE,38500,Rahul Mehta,Engineering,Company card
+2026-09-04,SLACK TECHNOLOGIES,22400,Meera Nair,Operations,Company card
+2026-09-05,"GITHUB, INC. COPILOT BUSINESS",16200,Rahul Mehta,Engineering,Company card
+2026-09-06,GOOGLE *GSUITE WORKSPACE,36000,Meera Nair,Operations,Company card
+2026-09-07,ANTHROPIC API USAGE,21400,Rahul Mehta,Engineering,Company card
+2026-09-08,ZOOM.US,6500,Meera Nair,Operations,Company card
+2026-09-09,CODEIUM WINDSURF PRO,2500,Vikram Rao,Data,Company card
+2026-09-10,FIGMA,9000,Kabir Das,Design,Company card
+2026-09-11,MIDJOURNEY INC.,2500,Kabir Das,Design,Company card
+2026-09-12,ANTHROPIC CLAUDE.AI TEAM,12600,Ananya Iyer,Product,Company card
+2026-09-13,ATLASSIAN JIRA,14200,Ananya Iyer,Product,Company card
+2026-09-14,OPENAI *API,9800,Vikram Rao,Data,Company card
+2026-09-15,HUBSPOT INC,28000,Sara Khan,Marketing,Company card
+2026-09-16,PERPLEXITY.AI PRO,1700,Neha Gupta,Sales,Reimbursement
+2026-09-17,AIRTEL BROADBAND,4720,Meera Nair,Operations,Company card
+2026-09-18,OPENAI *CHATGPT SUBSCR,1999,Neha Gupta,Sales,Reimbursement
+2026-09-19,NOTION LABS AI ADD-ON,4000,Meera Nair,Operations,Company card
+2026-09-20,AIR INDIA,18450,Neha Gupta,Sales,Company card
+2026-09-23,UBER INDIA,3200,Neha Gupta,Sales,Reimbursement
+2026-09-24,SWIGGY,2850,Arjun Shah,Finance,Reimbursement
+2026-09-25,ELEVENLABS.IO,1800,Sara Khan,Marketing,Company card
+2026-09-26,OPEN MARKET PVT LTD STATIONERY,4300,Meera Nair,Operations,Company card
+2026-09-27,WEWORK INDIA,240000,Arjun Shah,Finance,Company card
+2026-10-01,AMAZON WEB SERVICES,191500,Rahul Mehta,Engineering,Company card
+2026-10-02,OPENAI *CHATGPT TEAM,8500,Sara Khan,Marketing,Company card
+2026-10-03,ANYSPHERE INC CURSOR USAGE,46200,Rahul Mehta,Engineering,Company card
+2026-10-04,SLACK TECHNOLOGIES,22400,Meera Nair,Operations,Company card
+2026-10-05,"GITHUB, INC. COPILOT BUSINESS",16200,Rahul Mehta,Engineering,Company card
+2026-10-06,GOOGLE *GSUITE WORKSPACE,36000,Meera Nair,Operations,Company card
+2026-10-07,ANTHROPIC API USAGE,27900,Rahul Mehta,Engineering,Company card
+2026-10-08,ZOOM.US,6500,Meera Nair,Operations,Company card
+2026-10-09,CODEIUM WINDSURF PRO,2500,Vikram Rao,Data,Company card
+2026-10-10,FIGMA,9000,Kabir Das,Design,Company card
+2026-10-11,MIDJOURNEY INC.,2500,Kabir Das,Design,Company card
+2026-10-12,ANTHROPIC CLAUDE.AI TEAM,12600,Ananya Iyer,Product,Company card
+2026-10-13,ATLASSIAN JIRA,14200,Ananya Iyer,Product,Company card
+2026-10-14,OPENAI *API,11200,Vikram Rao,Data,Company card
+2026-10-15,HUBSPOT INC,28000,Sara Khan,Marketing,Company card
+2026-10-16,PERPLEXITY.AI PRO,1700,Neha Gupta,Sales,Reimbursement
+2026-10-17,AIRTEL BROADBAND,4720,Meera Nair,Operations,Company card
+2026-10-18,OPENAI *CHATGPT SUBSCR,1999,Neha Gupta,Sales,Reimbursement
+2026-10-19,NOTION LABS AI ADD-ON,4000,Meera Nair,Operations,Company card
+2026-10-21,OPENAI *CHATGPT SUBSCR,1999,Arjun Shah,Finance,Reimbursement
+2026-10-22,GOOGLE *GOOGLE ONE AI PREMIUM,1950,Sara Khan,Marketing,Reimbursement
+2026-10-23,UBER INDIA,4100,Neha Gupta,Sales,Reimbursement
+2026-10-24,SWIGGY,3400,Arjun Shah,Finance,Reimbursement
+2026-10-25,ELEVENLABS.IO,1800,Sara Khan,Marketing,Company card
+2026-10-27,WEWORK INDIA,240000,Arjun Shah,Finance,Company card
+2026-11-01,AMAZON WEB SERVICES,204300,Rahul Mehta,Engineering,Company card
+2026-11-02,OPENAI *CHATGPT TEAM,8500,Sara Khan,Marketing,Company card
+2026-11-03,ANYSPHERE INC CURSOR USAGE,61800,Rahul Mehta,Engineering,Company card
+2026-11-04,SLACK TECHNOLOGIES,23800,Meera Nair,Operations,Company card
+2026-11-05,"GITHUB, INC. COPILOT BUSINESS",29700,Rahul Mehta,Engineering,Company card
+2026-11-06,GOOGLE *GSUITE WORKSPACE,38400,Meera Nair,Operations,Company card
+2026-11-07,ANTHROPIC API USAGE,33100,Rahul Mehta,Engineering,Company card
+2026-11-08,ZOOM.US,6500,Meera Nair,Operations,Company card
+2026-11-09,CODEIUM WINDSURF PRO,2500,Vikram Rao,Data,Company card
+2026-11-10,FIGMA,9000,Kabir Das,Design,Company card
+2026-11-11,MIDJOURNEY INC.,2500,Kabir Das,Design,Company card
+2026-11-12,ANTHROPIC CLAUDE.AI TEAM,12600,Ananya Iyer,Product,Company card
+2026-11-13,ATLASSIAN JIRA,15600,Ananya Iyer,Product,Company card
+2026-11-14,OPENAI *API,10400,Vikram Rao,Data,Company card
+2026-11-15,HUBSPOT INC,28000,Sara Khan,Marketing,Company card
+2026-11-16,PERPLEXITY.AI PRO,1700,Neha Gupta,Sales,Reimbursement
+2026-11-17,AIRTEL BROADBAND,4720,Meera Nair,Operations,Company card
+2026-11-18,OPENAI *CHATGPT SUBSCR,1999,Neha Gupta,Sales,Reimbursement
+2026-11-19,NOTION LABS AI ADD-ON,4000,Meera Nair,Operations,Company card
+2026-11-20,AIR INDIA,23900,Neha Gupta,Sales,Company card
+2026-11-21,OPENAI *CHATGPT SUBSCR,1999,Arjun Shah,Finance,Reimbursement
+2026-11-22,GOOGLE *GOOGLE ONE AI PREMIUM,1950,Sara Khan,Marketing,Reimbursement
+2026-11-23,UBER INDIA,3650,Neha Gupta,Sales,Reimbursement
+2026-11-24,SWIGGY,5100,Arjun Shah,Finance,Reimbursement
+2026-11-25,ELEVENLABS.IO,3600,Sara Khan,Marketing,Company card
+2026-11-26,OPEN MARKET PVT LTD STATIONERY,3800,Meera Nair,Operations,Company card
+2026-11-27,WEWORK INDIA,240000,Arjun Shah,Finance,Company card
